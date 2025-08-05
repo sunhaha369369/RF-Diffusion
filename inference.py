@@ -365,3 +365,5 @@ if __name__ == '__main__':
     parser.add_argument('--device', default='cuda',
                         help='device for data generation')
     main(parser.parse_args())
+    # print('Inference completed.')
+    # print('You can find the generated data in the specified output directory.')
